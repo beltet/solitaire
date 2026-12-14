@@ -1,0 +1,66 @@
+<RCC>
+    <qresource prefix="/solitaire/deck">
+        <!-- 52 Face cards: suits in rows, ranks A-2-K in columns -->
+        <!-- Clubs (row 0) -->
+        <file alias="masters/clubs-a.png">../assets/deck-v2/masters/clubs-a.png</file>
+        <file alias="masters/clubs-2.png">../assets/deck-v2/masters/clubs-2.png</file>
+        <file alias="masters/clubs-3.png">../assets/deck-v2/masters/clubs-3.png</file>
+        <file alias="masters/clubs-4.png">../assets/deck-v2/masters/clubs-4.png</file>
+        <file alias="masters/clubs-5.png">../assets/deck-v2/masters/clubs-5.png</file>
+        <file alias="masters/clubs-6.png">../assets/deck-v2/masters/clubs-6.png</file>
+        <file alias="masters/clubs-7.png">../assets/deck-v2/masters/clubs-7.png</file>
+        <file alias="masters/clubs-8.png">../assets/deck-v2/masters/clubs-8.png</file>
+        <file alias="masters/clubs-9.png">../assets/deck-v2/masters/clubs-9.png</file>
+        <file alias="masters/clubs-10.png">../assets/deck-v2/masters/clubs-10.png</file>
+        <file alias="masters/clubs-j.png">../assets/deck-v2/masters/clubs-j.png</file>
+        <file alias="masters/clubs-q.png">../assets/deck-v2/masters/clubs-q.png</file>
+        <file alias="masters/clubs-k.png">../assets/deck-v2/masters/clubs-k.png</file>
+        <!-- Diamonds (row 1) -->
+        <file alias="masters/diamonds-a.png">../assets/deck-v2/masters/diamonds-a.png</file>
+        <file alias="masters/diamonds-2.png">../assets/deck-v2/masters/diamonds-2.png</file>
+        <file alias="masters/diamonds-3.png">../assets/deck-v2/masters/diamonds-3.png</file>
+        <file alias="masters/diamonds-4.png">../assets/deck-v2/masters/diamonds-4.png</file>
+        <file alias="masters/diamonds-5.png">../assets/deck-v2/masters/diamonds-5.png</file>
+        <file alias="masters/diamonds-6.png">../assets/deck-v2/masters/diamonds-6.png</file>
+        <file alias="masters/diamonds-7.png">../assets/deck-v2/masters/diamonds-7.png</file>
+        <file alias="masters/diamonds-8.png">../assets/deck-v2/masters/diamonds-8.png</file>
+        <file alias="masters/diamonds-9.png">../assets/deck-v2/masters/diamonds-9.png</file>
+        <file alias="masters/diamonds-10.png">../assets/deck-v2/masters/diamonds-10.png</file>
+        <file alias="masters/diamonds-j.png">../assets/deck-v2/masters/diamonds-j.png</file>
+        <file alias="masters/diamonds-q.png">../assets/deck-v2/masters/diamonds-q.png</file>
+        <file alias="masters/diamonds-k.png">../assets/deck-v2/masters/diamonds-k.png</file>
+        <!-- Hearts (row 2) -->
+        <file alias="masters/hearts-a.png">../assets/deck-v2/masters/hearts-a.png</file>
+        <file alias="masters/hearts-2.png">../assets/deck-v2/masters/hearts-2.png</file>
+        <file alias="masters/hearts-3.png">../assets/deck-v2/masters/hearts-3.png</file>
+        <file alias="masters/hearts-4.png">../assets/deck-v2/masters/hearts-4.png</file>
+        <file alias="masters/hearts-5.png">../assets/deck-v2/masters/hearts-5.png</file>
+        <file alias="masters/hearts-6.png">../assets/deck-v2/masters/hearts-6.png</file>
+        <file alias="masters/hearts-7.png">../assets/deck-v2/masters/hearts-7.png</file>
+        <file alias="masters/hearts-8.png">../assets/deck-v2/masters/hearts-8.png</file>
+        <file alias="masters/hearts-9.png">../assets/deck-v2/masters/hearts-9.png</file>
+        <file alias="masters/hearts-10.png">../assets/deck-v2/masters/hearts-10.png</file>
+        <file alias="masters/hearts-j.png">../assets/deck-v2/masters/hearts-j.png</file>
+        <file alias="masters/hearts-q.png">../assets/deck-v2/masters/hearts-q.png</file>
+        <file alias="masters/hearts-k.png">../assets/deck-v2/masters/hearts-k.png</file>
+        <!-- Spades (row 3) -->
+        <file alias="masters/spades-a.png">../assets/deck-v2/masters/spades-a.png</file>
+        <file alias="masters/spades-2.png">../assets/deck-v2/masters/spades-2.png</file>
+        <file alias="masters/spades-3.png">../assets/deck-v2/masters/spades-3.png</file>
+        <file alias="masters/spades-4.png">../assets/deck-v2/masters/spades-4.png</file>
+        <file alias="masters/spades-5.png">../assets/deck-v2/masters/spades-5.png</file>
+        <file alias="masters/spades-6.png">../assets/deck-v2/masters/spades-6.png</file>
+        <file alias="masters/spades-7.png">../assets/deck-v2/masters/spades-7.png</file>
+        <file alias="masters/spades-8.png">../assets/deck-v2/masters/spades-8.png</file>
+        <file alias="masters/spades-9.png">../assets/deck-v2/masters/spades-9.png</file>
+        <file alias="masters/spades-10.png">../assets/deck-v2/masters/spades-10.png</file>
+        <file alias="masters/spades-j.png">../assets/deck-v2/masters/spades-j.png</file>
+        <file alias="masters/spades-q.png">../assets/deck-v2/masters/spades-q.png</file>
+        <file alias="masters/spades-k.png">../assets/deck-v2/masters/spades-k.png</file>
+        <!-- 4 Back designs (row 4) -->
+        <file alias="back-midnight-orrery.png">../assets/deck-v2/masters/midnight-orrery.png</file>
+        <file alias="back-tide-loom.png">../assets/deck-v2/masters/tide-loom.png</file>
+        <file alias="back-firefly-switchboard.png">../assets/deck-v2/masters/firefly-switchboard.png</file>
+        <file alias="back-glasshouse-after-rain.png">../assets/deck-v2/masters/glasshouse-after-rain.png</file>
+    </qresource>
+</RCC>

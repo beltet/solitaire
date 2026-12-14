@@ -1,0 +1,80 @@
+{
+    "agents": [
+        "code-reviewer",
+        "image-analyst",
+        "orchestrator",
+        "performance-engineer",
+        "software-engineer",
+        "system-architect",
+        "technical-documenter",
+        "ux-ui-designer",
+        "verification-engineer"
+    ],
+    "git": {
+        "author": "",
+        "branch": "main",
+        "email": "",
+        "host": "",
+        "mode": "local",
+        "remote": "origin",
+        "repo": "",
+        "ssh_identity": "",
+        "ssh_port": 22,
+        "ssh_user": "git"
+    },
+    "models": {
+        "code-reviewer": "openai/gpt-6.1-sol",
+        "image-analyst": "openai/gpt-6.1-terra",
+        "orchestrator": "openai/gpt-6.1-sol",
+        "performance-engineer": "openai/gpt-6.1-sol",
+        "software-engineer": "local-strata/qwen4-35b-a3b-ud-iq4_xs",
+        "system-architect": "openai/gpt-6.1-sol",
+        "technical-documenter": "openai/gpt-6-luna",
+        "ux-ui-designer": "openai/gpt-6.1-terra",
+        "verification-engineer": "openai/gpt-6.1-sol"
+    },
+    "policy": {
+        "agent_overrides": {
+        },
+        "devices": [
+        ],
+        "git": {
+            "commit": "allow",
+            "destructive": "deny",
+            "fetch": "ask",
+            "force_push": "deny",
+            "merge": "ask",
+            "pull": "ask",
+            "push": "deny"
+        },
+        "hardware": {
+            "firmware": "deny",
+            "usb": "deny"
+        },
+        "network": {
+            "allow": [
+            ],
+            "deny": [
+            ],
+            "internet": "allow"
+        },
+        "paths": [
+        ],
+        "paths_deny": [
+        ],
+        "shares": [
+        ],
+        "shares_deny": [
+        ],
+        "tools": {
+            "bash": "allow",
+            "edit": "allow",
+            "external_directory": "allow",
+            "read": "allow",
+            "webfetch": "ask",
+            "websearch": "ask"
+        },
+        "unattended": false
+    },
+    "version": 3
+}

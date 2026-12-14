@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/solitaire/icons">
+        <file alias="icon_16.png">../src/icon_16.png</file>
+        <file alias="icon_32.png">../src/icon_32.png</file>
+        <file alias="icon_48.png">../src/icon_48.png</file>
+        <file alias="icon_64.png">../src/icon_64.png</file>
+        <file alias="icon_128.png">../src/icon_128.png</file>
+        <file alias="icon_256.png">../src/icon_256.png</file>
+    </qresource>
+</RCC>

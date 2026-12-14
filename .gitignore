@@ -1,0 +1,72 @@
+# Solitaire public-repo ignore rules.
+# Deliberately NOT ignored: CMakeLists.txt, resources.cmake, solitaire.desktop,
+# translations.qrc.in, src/ (incl. icon_*.png used by resources/icons.qrc and
+# install rules), resources/*.qrc, assets/deck-v2/** (checked-in deck masters,
+# SVGs, atlases and generate.py), tests/, tools/, translations/solitaire_sv.ts,
+# README.md, opencode.json, AGENTS.md, AGENT_ACCESS_POLICY.json, PROJECT_BRIEF.md,
+# .agents-opencode/config.json, .agents-opencode/TEAM_REGISTRY.md,
+# .opencode/agents/, .opencode/team/, .opencode/package.json,
+# .opencode/package-lock.json (tracked per publication decision).
+
+# Local agent work evidence and working notes (verification reports, snapshots,
+# install prefixes) — kept locally, not part of the public repo.
+.local-work/
+
+# agents-opencode GUI state: local backups and logs only.
+.agents-opencode/backups/
+.agents-opencode/logs/
+
+# CMake/Ninja/CTest build trees and install outputs.
+build*/
+Testing/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# Compiler/linker artifacts.
+*.o
+*.obj
+*.a
+*.lo
+*.la
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.lib
+*.exp
+
+# Generated translation binaries. qt_add_translation compiles .ts -> .qm into
+# the build tree; a stray *.qm in the source tree is a stale generated artifact.
+*.qm
+
+# Qt build-tree generated sources (defensive; normally only under build*/).
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# Node dependencies of the local OpenCode plugin setup.
+.opencode/node_modules/
+
+# Secret material — never publish.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+.netrc
+*_credentials
+secrets/
+
+# OS/editor junk.
+.DS_Store
+Thumbs.db
+*~
+*.swp

@@ -1,0 +1,43 @@
+{
+    "agent_overrides": {
+    },
+    "devices": [
+    ],
+    "git": {
+        "commit": "allow",
+        "destructive": "deny",
+        "fetch": "ask",
+        "force_push": "deny",
+        "merge": "ask",
+        "pull": "ask",
+        "push": "deny"
+    },
+    "hardware": {
+        "firmware": "deny",
+        "usb": "deny"
+    },
+    "network": {
+        "allow": [
+        ],
+        "deny": [
+        ],
+        "internet": "allow"
+    },
+    "paths": [
+    ],
+    "paths_deny": [
+    ],
+    "shares": [
+    ],
+    "shares_deny": [
+    ],
+    "tools": {
+        "bash": "allow",
+        "edit": "allow",
+        "external_directory": "allow",
+        "read": "allow",
+        "webfetch": "ask",
+        "websearch": "ask"
+    },
+    "unattended": false
+}

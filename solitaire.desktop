@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Solitaire
+Name[sv]=Harpan
+Comment=Classic Klondike Solitaire Card Game
+Comment[sv]=Klassiskt Klondike Solitaire-kortspel
+Exec=Solitaire
+Icon=solitaire
+Terminal=false
+Categories=Game;CardGame;
+StartupNotify=false
+Keywords=solitaire;klondike;cards;harpan;

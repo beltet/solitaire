@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/solitaire/translations">
+        <file alias="solitaire_sv.qm">../translations/solitaire_sv.qm</file>
+    </qresource>
+</RCC>
